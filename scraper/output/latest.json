@@ -1,0 +1,2894 @@
+{
+  "generated_at": "2026-12-02T21:41:38.023613+00:00",
+  "month": "2026-12",
+  "days": [
+    {
+      "date": "2026-12-01",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Pancar Çorbası",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Mantar Çorbası",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Pancar Çorbası / Mantar Çorbası"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Fırında Tavuk Pirzola",
+                "Soğan Halkası",
+                "Lavaş"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Karışık Dolma",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Fırında Tavuk Pirzola +Soğan Halkası+Lavaş / Karışık Dolma"
+        },
+        {
+          "type": "single",
+          "name": "Yoğurtlu Makarna",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Karışık Salata",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Terbiyeli Tavuk Çorbası",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Süzme Mercimek Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Terbiyeli Tavuk Çorbası / Süzme Mercimek Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Etsiz Kuru Fasulye",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Ratatuy",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Etsiz Kuru Fasulye / Ratatuy"
+        },
+        {
+          "type": "single",
+          "name": "Salçalı Bulgur Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Cevizli Kadayıf",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Karışık Turşu",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Tarhana Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Mısır Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Tarhana Çorba / Mısır Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "İzmir Köfte",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Tavuk Haşlama",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Taze Fasulye Yemeği",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "İzmir Köfte / Tavuk Haşlama / Taze Fasulye Yemeği"
+        },
+        {
+          "type": "single",
+          "name": "Tel Şehriyeli Pirinç Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Karışık Salata",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Ezogelin Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Yayla Çorbası",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Ezogelin Çorba / Yayla Çorbası"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Tavuk Külbastı",
+                "Elma Dilim Patates"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Falafel",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Tavuk Külbastı +Elma Dilim Patates / Falafel"
+        },
+        {
+          "type": "single",
+          "name": "Domates Soslu Makarna",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Haydari",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Domates Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Tutmaç Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Domates Çorba / Tutmaç Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Et Sote",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Tavuk Sote",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "İmam Bayıldı",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Et Sote / Tavuk Sote / İmam Bayıldı"
+        },
+        {
+          "type": "single",
+          "name": "Arpa Şehriyeli Bulgur Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Cacık",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Şehriye Çorbası",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Brokoli Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Şehriye Çorbası / Brokoli Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Fırında Tavuk Kanat",
+                "Patates Kızartması"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Pırasa Yemeği",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Fırında Tavuk Kanat +Patates Kızartması / Pırasa Yemeği"
+        },
+        {
+          "type": "single",
+          "name": "Garnitürlü Pirinç Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Islak Kek",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Mercimek Çorbası",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Düğün Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Mercimek Çorbası / Düğün Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Etsiz Nohut Yemeği",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Karnabahar Kızartması",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Etsiz Nohut Yemeği / Karnabahar Kızartması"
+        },
+        {
+          "type": "single",
+          "name": "Salçalı Bulgur Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Yoğurt",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Şekerpare",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Mengen Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Yayla Çorbası",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Mengen Çorba / Yayla Çorbası"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Tavuk Fajita",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Ispanak Yemeği",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Tavuk Fajita / Ispanak Yemeği"
+        },
+        {
+          "type": "single",
+          "name": "Makarna (Seçenekli Soslu)",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Havuç Tarator",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Ezogelin Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Mısır Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Ezogelin Çorba / Mısır Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Çoban Kavurma",
+                "Köz Sebze",
+                "Lavaş"
+              ]
+            },
+            {
+              "type": "combo",
+              "parts": [
+                "Çıtır Tavuk",
+                "Patates Kızartması"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Kabak Mücver",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Çoban Kavurma +Köz Sebze+Lavaş / Çıtır Tavuk +Patates Kızartması / Kabak Mücver"
+        },
+        {
+          "type": "single",
+          "name": "Garnitürlü Pirinç Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Trileçe",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Domates Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Terbiyeli Havuçlu Tel Şehriye Çorbası",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Domates Çorba / Terbiyeli Havuçlu Tel Şehriye Çorbası"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Tavuk Kavurma",
+                "Patates Kroket"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Falafel",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Tavuk Kavurma +Patates Kroket / Falafel"
+        },
+        {
+          "type": "single",
+          "name": "Yoğurtlu Makarna",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Kaşık Salata",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Pancar Çorbası",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Süzme Mercimek Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Pancar Çorbası / Süzme Mercimek Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Hamburger",
+                "Patates Kızartması"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Karnabahar Kızartması",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Hamburger +Patates Kızartması / Karnabahar Kızartması"
+        },
+        {
+          "type": "single",
+          "name": "Seçenek Soslu Makarna",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Ayran Suyu",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Meyve Suyu",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Ayran/Meyve Suyu"
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Tarhana Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Anadolu Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Tarhana Çorba / Anadolu Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Fırında Tavuk Pirzola",
+                "Köz Sebze",
+                "Lavaş"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Mevsim Türlü",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Fırında Tavuk Pirzola +Köz Sebze+Lavaş / Mevsim Türlü"
+        },
+        {
+          "type": "single",
+          "name": "Yeşil Mercimekli Bulgur Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Karışık Salata",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Yoğurtlu Yüksük Çorbası",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Milliye Çorbası",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Yoğurtlu Yüksük Çorbası / Milliye Çorbası"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Tas Kebabı",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Tavuklu Çökertme Kebabı",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Domates Soslu Karışık Kızartma",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Tas Kebabı / Tavuklu Çökertme Kebabı / Domates Soslu Karışık Kızartma"
+        },
+        {
+          "type": "single",
+          "name": "Tel Şehriyeli Pirinç Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Pembe Sultan",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Kesme Aşı Çorbası",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Yayla Çorbası",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Kesme Aşı Çorbası / Yayla Çorbası"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Tavuk Şinitzel",
+                "Patates Kroket"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Karışık Dolma",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Tavuk Şinitzel +Patates Kroket / Karışık Dolma"
+        },
+        {
+          "type": "single",
+          "name": "Yoğurtlu Makarna",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Havuç Salatası",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Şehriye Çorbası",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Süzme Mercimek Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Şehriye Çorbası / Süzme Mercimek Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Terbiyeli Sulu Köfte",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Tavuk Haşlama",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "combo",
+              "parts": [
+                "Karnabahar Kızartması",
+                "Yoğurt"
+              ]
+            }
+          ],
+          "raw": "Terbiyeli Sulu Köfte / Tavuk Haşlama / Karnabahar Kızartması +Yoğurt"
+        },
+        {
+          "type": "single",
+          "name": "Salçalı Bulgur Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Barbunya Pilaki",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Tarhana Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Gırar Çorbası (Doğu Anadolu Çorbası)",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Tarhana Çorba / Gırar Çorbası (Doğu Anadolu Çorbası)"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Çıtır Tavuk",
+                "Soğan Halkası",
+                "Lavaş"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Karışık Sebze Graten",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Çıtır Tavuk +Soğan Halkası+Lavaş / Karışık Sebze Graten"
+        },
+        {
+          "type": "single",
+          "name": "Peynirli Erişte",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Sütlaç",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Domates Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Mantar Çorbası",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Domates Çorba / Mantar Çorbası"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Akçaabat Köfte",
+                "Köz Sebze",
+                "Lavaş"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Tavuk Sote",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Kabak Sandal",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Akçaabat Köfte +Köz Sebze+Lavaş / Tavuk Sote / Kabak Sandal"
+        },
+        {
+          "type": "single",
+          "name": "Garnitürlü Pirinç Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Ayran",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Pancar Çorbası",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Düğün Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Pancar Çorbası / Düğün Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Etsiz Kuru Fasulye",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "İmam Bayıldı",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Etsiz Kuru Fasulye / İmam Bayıldı"
+        },
+        {
+          "type": "single",
+          "name": "Tel Şehriyeli Bulgur Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Cevizli Baklava",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Karışık Turşu",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Köz Biber Çorbası",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Toyga Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Köz Biber Çorbası / Toyga Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Soya Soslu Tavuk",
+                "Mısır Salatası"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Karışık Dolma",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Soya Soslu Tavuk +Mısır Salatası / Karışık Dolma"
+        },
+        {
+          "type": "single",
+          "name": "Seçenek Soslu Makarna",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Haydari",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Tarhana Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Tutmaç Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Tarhana Çorba / Tutmaç Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Fırında Patlıcan Kebabı",
+                "Lavaş"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Tavuk Fajita",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Taze Fasulye Yemeği",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Fırında Patlıcan Kebabı +Lavaş / Tavuk Fajita / Taze Fasulye Yemeği"
+        },
+        {
+          "type": "single",
+          "name": "Mısırlı Pirinç Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Ayran",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Köz Biber Çorbası",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Yayla Çorbası",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Köz Biber Çorbası / Yayla Çorbası"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Tavuklu Çökertme Kebabı",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "combo",
+              "parts": [
+                "Karışık Dolma",
+                "Yoğurt"
+              ]
+            }
+          ],
+          "raw": "Tavuklu Çökertme Kebabı / Karışık Dolma +Yoğurt"
+        },
+        {
+          "type": "single",
+          "name": "Salçalı Makarna",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Browni",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Ezogelin Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Brokoli Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Ezogelin Çorba / Brokoli Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Orman Kebabı",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Tavuk Fajita",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Domates Soslu Karışık Kızartma",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Orman Kebabı / Tavuk Fajita / Domates Soslu Karışık Kızartma"
+        },
+        {
+          "type": "single",
+          "name": "Garnitürlü Pirinç Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "combo",
+          "parts": [
+            "Çiğ Köfte",
+            "Yeşillik"
+          ],
+          "raw": "Çiğ Köfte+Yeşillik"
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Domates Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Süzme Mercimek Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Domates Çorba / Süzme Mercimek Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Tavuk Külbastı",
+                "Patates Kroket"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Bezelye Yemeği",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Tavuk Külbastı +Patates Kroket / Bezelye Yemeği"
+        },
+        {
+          "type": "single",
+          "name": "Peynirli Erişte",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Bahçe Salata",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Kesme Aşı Çorbası",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Un Çorbası",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Kesme Aşı Çorbası / Un Çorbası"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Hamburger",
+                "Patates Kızartması"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Karnabahar Kızartması",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Hamburger +Patates Kızartması / Karnabahar Kızartması"
+        },
+        {
+          "type": "single",
+          "name": "Seçenek Soslu Makarna",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Coleslaw(Mayonezsiz)",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Köz Biber Çorbası",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Terbiyeli Tavuk Çorbası",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Köz Biber Çorbası / Terbiyeli Tavuk Çorbası"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Etsiz Nohut Yemeği",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Karışık Sebze Graten",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Etsiz Nohut Yemeği / Karışık Sebze Graten"
+        },
+        {
+          "type": "single",
+          "name": "Salçalı Bulgur Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Yoğurt",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Kalburabastı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Mengen Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Süzme Mercimek Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Mengen Çorba / Süzme Mercimek Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Tavuk Şinitzel",
+                "Patates Kroket"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Karışık Dolma",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Tavuk Şinitzel +Patates Kroket / Karışık Dolma"
+        },
+        {
+          "type": "single",
+          "name": "Köri Soslu Makarna (Kremasız)",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Yoğurtlu Kereviz",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Tarhana Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Mantar Çorbası",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Tarhana Çorba / Mantar Çorbası"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Et Sote",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "combo",
+              "parts": [
+                "Fırında Tavuk Pirzola",
+                "Elma Dilim Patates"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "İmam Bayıldı",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Et Sote / Fırında Tavuk Pirzola +Elma Dilim Patates / İmam Bayıldı"
+        },
+        {
+          "type": "single",
+          "name": "Tel Şehriyeli Pirinç Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Karışık Salata",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Ezogelin Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Mısır Çorba",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Ezogelin Çorba / Mısır Çorba"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "İnegöl Köfte",
+                "Köz Sebze",
+                "Lavaş"
+              ]
+            },
+            {
+              "type": "combo",
+              "parts": [
+                "Soya Soslu Tavuk",
+                "Brokoli Salatası"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Ratatuy",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "İnegöl Köfte +Köz Sebze+Lavaş / Soya Soslu Tavuk +Brokoli Salatası / Ratatuy"
+        },
+        {
+          "type": "single",
+          "name": "Seçenek Soslu Makarna",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Ayran Suyu",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Meyve Suyu",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Ayran/Meyve Suyu"
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Şehriye Çorbası",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Terbiyeli Sebze Çorbası",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Şehriye Çorbası / Terbiyeli Sebze Çorbası"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Yeşil Mercimek Yemeği",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Domates Soslu Karışık Kızartma",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Yeşil Mercimek Yemeği / Domates Soslu Karışık Kızartma"
+        },
+        {
+          "type": "single",
+          "name": "Arpa Şehriyeli Bulgur Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Cevizli Kadayıf",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Karışık Turşu",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Domates Çorba",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Yayla Çorbası",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Domates Çorba / Yayla Çorbası"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Tavuklu Çökertme Kebabı",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Karnabahar Kızartması",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Tavuklu Çökertme Kebabı / Karnabahar Kızartması"
+        },
+        {
+          "type": "single",
+          "name": "Peynirli Makarna",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Kaşık Salata",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "source": "kyk_izmir_dinner",
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "single",
+              "name": "Mercimek Çorbası",
+              "kcal": null,
+              "portion": null
+            },
+            {
+              "type": "single",
+              "name": "Yoğurtlu Yüksük Çorbası",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Mercimek Çorbası / Yoğurtlu Yüksük Çorbası"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "combo",
+              "parts": [
+                "Et Tandır",
+                "Lavaş"
+              ]
+            },
+            {
+              "type": "combo",
+              "parts": [
+                "Fırında Tavuk Baget",
+                "Soğan Halkası",
+                "Lavaş"
+              ]
+            },
+            {
+              "type": "single",
+              "name": "Taze Fasulye Yemeği",
+              "kcal": null,
+              "portion": null
+            }
+          ],
+          "raw": "Et Tandır +Lavaş / Fırında Tavuk Baget +Soğan Halkası+Lavaş / Taze Fasulye Yemeği"
+        },
+        {
+          "type": "single",
+          "name": "Garnitürlü Pirinç Pilavı",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Supangle",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "500 ml Su",
+          "kcal": null,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Çeyrek Ekmek",
+          "kcal": null,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Domatesli Şehriye Çorbası",
+          "kcal": 125,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Kıymalı Kaşarlı Kabak Graten",
+          "kcal": 300,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Nohutlu Pirinç Pilavı",
+          "kcal": 360,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Haşhaşlı Revani",
+          "kcal": 320,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Ezogelin Çorbası",
+          "kcal": 130,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Misket Köfte",
+          "kcal": 345,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Erişte",
+          "kcal": 325,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Yoğurt",
+          "kcal": 146,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Tarhana Çorba",
+          "kcal": 110,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Tavuk Fajita",
+          "kcal": 305,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Kısır",
+          "kcal": 325,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Ayran",
+          "kcal": 72,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Yeşil Mercimek Çorbası",
+          "kcal": 130,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Tas Kebabı",
+          "kcal": 283,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Bulgur Pilavı",
+          "kcal": 350,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Beyaz Lahana Salatası",
+          "kcal": 80,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Havuçlu Mısır Çorba",
+          "kcal": 145,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Etli Kuru Fasulye",
+          "kcal": 275,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Şehriyeli Pirinç Pilavı",
+          "kcal": 340,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Karışık Turşu",
+          "kcal": 20,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Mercimek Çorba",
+          "kcal": 150,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Kıymalı Çökertme Kebabı",
+          "kcal": 363,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Şehriyeli Bulgur Pilavı",
+          "kcal": 345,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Meyve",
+          "kcal": 90,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Toyga Çorba",
+          "kcal": 115,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "İzmir Köfte",
+          "kcal": 320,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Gökkuşağı Pilavı",
+          "kcal": 355,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Mevsim Salata",
+          "kcal": 110,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Kremalı Mantar Çorba",
+          "kcal": 150,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Tavuk Kavurma",
+          "kcal": 260,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Erişte",
+          "kcal": 325,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Ayran",
+          "kcal": 72,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Ezogelin Çorba",
+          "kcal": 130,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Portakallı Etli Kereviz",
+          "kcal": 230,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Ispanaklı Peynirli Börek",
+          "kcal": 380,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Sütlaç",
+          "kcal": 190,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Kaşarlı Domates Çorbası",
+          "kcal": 120,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Etli Nohut",
+          "kcal": 285,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Mercimekli Bulgur Pilavı",
+          "kcal": 355,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Meyve",
+          "kcal": 90,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Terbiyeli Şehriye Çorba",
+          "kcal": 140,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Kıymalı Karnabahar",
+          "kcal": 205,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Nohutlu Pirinç Pilavı",
+          "kcal": 360,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Cacık",
+          "kcal": 80,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Ezogelin Çorba",
+          "kcal": 130,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Fırın Köfte",
+          "kcal": 310,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Maydanozlu Peynirli Erişte",
+          "kcal": 350,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Beyaz Lahana Salatası",
+          "kcal": 80,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Brokoli Çorbası",
+          "kcal": 110,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Fırın But",
+          "kcal": 345,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Şehriyeli Pirinç Pilavı",
+          "kcal": 340,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Ayran",
+          "kcal": 72,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Mercimek Çorba",
+          "kcal": 150,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Balık + Salata",
+          "kcal": 255,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Fasulye Piyaz",
+          "kcal": 220,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "İrmik Helvası",
+          "kcal": 360,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Yeşil Mercimek Çorbası",
+          "kcal": 130,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Sebzeli Tavuk Döner",
+          "kcal": 310,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Mısırlı Pirinç Pilavı",
+          "kcal": 365,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Ayran",
+          "kcal": 72,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Mercimek Çorba",
+          "kcal": 150,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Kıymalı Kaşarlı Fırın Patates",
+          "kcal": 310,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Soslu Makarna",
+          "kcal": 325,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Meyve",
+          "kcal": 90,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Arabaşı Çorbası",
+          "kcal": 130,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Garnitürlü Rosto Köfte",
+          "kcal": 320,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Bulgur Pilavı",
+          "kcal": 350,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Mevsim Salata",
+          "kcal": 110,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Yoğurt Çorba",
+          "kcal": 140,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Kıymalı Bezelye",
+          "kcal": 240,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Şehriyeli Pirinç Pilavı",
+          "kcal": 340,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Browni",
+          "kcal": 285,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Ezogelin Çorba",
+          "kcal": 130,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Şehriyeli Güveç",
+          "kcal": 375,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Zeytinyağlı Türlü",
+          "kcal": 210,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Yoğurt",
+          "kcal": 146,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Yoğurt Çorba",
+          "kcal": 140,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Kıymalı Taze Fasulye",
+          "kcal": 230,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Bulgur Pilavı",
+          "kcal": 350,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Meyve",
+          "kcal": 90,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Tavuk Suyu Çorba",
+          "kcal": 155,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Kıymalı Mengen Musakka",
+          "kcal": 285,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Pirinç Pilavı",
+          "kcal": 340,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Cacık",
+          "kcal": 80,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Tarhana Çorba",
+          "kcal": 110,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Ekşili Köfte",
+          "kcal": 310,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Fesleğenli Makarna",
+          "kcal": 325,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Mevsim Salata",
+          "kcal": 110,
+          "portion": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "source": "iyte_lunch",
+      "items": [
+        {
+          "type": "single",
+          "name": "Mercimek Çorba",
+          "kcal": 150,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Hindi Tandır",
+          "kcal": 290,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "İçli Pilav",
+          "kcal": 355,
+          "portion": null
+        },
+        {
+          "type": "single",
+          "name": "Baklava",
+          "kcal": 380,
+          "portion": null
+        }
+      ]
+    }
+  ]
+}

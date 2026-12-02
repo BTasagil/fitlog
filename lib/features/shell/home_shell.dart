@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../nutrition/nutrition_screen.dart';
+import '../settings/settings_screen.dart';
 import '../today/today_screen.dart';
 
 class HomeShell extends StatefulWidget {
@@ -14,10 +16,10 @@ class _HomeShellState extends State<HomeShell> {
 
   static const _pages = <Widget>[
     TodayScreen(),
-    _Placeholder('Beslenme', 'Faz 2'),
+    NutritionScreen(),
     _Placeholder('Antrenman', 'Faz 4'),
     _Placeholder('Vücut', 'Faz 5'),
-    _Placeholder('Ayarlar', 'Faz 7-8'),
+    SettingsScreen(),
   ];
 
   @override
