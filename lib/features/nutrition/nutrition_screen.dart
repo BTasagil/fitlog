@@ -9,6 +9,10 @@ import '../../ui/dialogs.dart';
 import 'food_library_screen.dart';
 import 'meal_editor_screen.dart';
 import 'templates_screen.dart';
+import '../menus/menus_screen.dart';
+import '../../domain/menu_models.dart';
+import '../menus/menu_items_widget.dart';
+import '../menus/menu_providers.dart';
 
 class NutritionScreen extends ConsumerStatefulWidget {
   const NutritionScreen({super.key});
@@ -70,11 +74,21 @@ class _NutritionScreenState extends ConsumerState<NutritionScreen> {
     final meals = ref.watch(mealsOfDayProvider(date));
     final totals = ref.watch(dayTotalsProvider(date)).value;
     final text = Theme.of(context).textTheme;
+    final now = ref.watch(clockProvider).value ?? DateTime.now();
+    final suggestedSource =
+      date == today ? activeSuggestedMenuSource(now) : null;
+    final menuPayload =
+      suggestedSource == null ? null : ref.watch(menuPayloadProvider).value;
 
     return Scaffold(
       appBar: AppBar(
         title: const Text('Beslenme'),
         actions: [
+          IconButton(
+            tooltip: 'Yemekhane Menüleri',
+            icon: const Icon(Icons.restaurant_menu),
+            onPressed: () => _push(const MenusScreen()),
+          ),
           PopupMenuButton<String>(
             onSelected: (v) {
               switch (v) {
@@ -145,19 +159,35 @@ class _NutritionScreenState extends ConsumerState<NutritionScreen> {
             child: meals.when(
               loading: () => const Center(child: CircularProgressIndicator()),
               error: (e, _) => Center(child: Text('Hata: $e')),
-              data: (list) => list.isEmpty
-                  ? const Center(child: Text('Bu gün için kayıt yok.'))
-                  : ListView(
-                      padding: const EdgeInsets.fromLTRB(12, 0, 12, 96),
-                      children: [
-                        for (final m in list)
-                          _MealCard(
-                            m: m,
-                            onTap: () => _push(MealEditorScreen(existing: m)),
-                            onAction: (a) => _mealAction(a, m),
-                          ),
-                      ],
-                    ),
+              data: (list) {
+                MenuDay? suggestedDay;
+                if (suggestedSource != null && menuPayload != null) {
+                  for (final d in menuPayload.days) {
+                    if (d.date == date && d.source == suggestedSource) {
+                      suggestedDay = d;
+                      break;
+                    }
+                  }
+                }
+
+                if (list.isEmpty && suggestedDay == null) {
+                  return const Center(child: Text('Bu gün için kayıt yok.'));
+                }
+
+                return ListView(
+                  padding: const EdgeInsets.fromLTRB(12, 0, 12, 96),
+                  children: [
+                    if (suggestedDay != null)
+                      _SuggestedMenuCard(day: suggestedDay),
+                    for (final m in list)
+                      _MealCard(
+                        m: m,
+                        onTap: () => _push(MealEditorScreen(existing: m)),
+                        onAction: (a) => _mealAction(a, m),
+                      ),
+                  ],
+                );
+              },
             ),
           ),
         ],
@@ -220,6 +250,35 @@ class _MealCard extends StatelessWidget {
             ],
           ),
         ),
+      ),
+    );
+  }
+}
+
+class _SuggestedMenuCard extends StatelessWidget {
+  const _SuggestedMenuCard({required this.day});
+
+  final MenuDay day;
+
+  @override
+  Widget build(BuildContext context) {
+    final isIyte = day.source == 'iyte_lunch';
+    final title = isIyte ? 'Öneri · İYTE Öğle Menüsü' : 'Öneri · KYK Akşam Menüsü';
+
+    return Card(
+      margin: const EdgeInsets.only(bottom: 12),
+      child: ExpansionTile(
+        initiallyExpanded: true,
+        leading: Icon(isIyte ? Icons.school_outlined : Icons.dinner_dining_outlined),
+        title: Text(title, style: Theme.of(context).textTheme.titleSmall),
+        subtitle: Text(
+          isIyte ? '11:30–14:00 arası aktif' : '16:00–23:00 arası aktif',
+          style: Theme.of(context).textTheme.bodySmall,
+        ),
+        childrenPadding: const EdgeInsets.fromLTRB(8, 0, 8, 12),
+        children: [
+          MenuDayPicker(day: day, compact: true),
+        ],
       ),
     );
   }

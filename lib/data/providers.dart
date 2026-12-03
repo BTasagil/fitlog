@@ -5,6 +5,7 @@ import 'db/daos/meals_dao.dart';
 import 'db/daos/routines_dao.dart';
 import 'db/daos/templates_dao.dart';
 import 'db/database.dart';
+import 'water_repository.dart';
 
 final dbProvider = Provider<AppDatabase>((ref) {
   final db = AppDatabase.defaults();
@@ -64,4 +65,12 @@ final settingProvider = StreamProvider.family<String?, String>(
 
 final dayCompleteProvider = StreamProvider.family<bool, String>(
   (ref, date) => ref.watch(dbProvider).settingsDao.watchDayComplete(date),
+);
+
+final waterRepositoryProvider = Provider<WaterRepository>(
+  (ref) => WaterRepository(ref.watch(dbProvider)),
+);
+
+final waterOverviewProvider = StreamProvider.family<WaterOverview, String>(
+  (ref, date) => ref.watch(waterRepositoryProvider).watchOverview(date),
 );
